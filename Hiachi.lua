@@ -598,6 +598,7 @@ local function SpawnHiachi(sightValue)
 end
 
 local function CreateSettingsGui()
+	--[[
 	local screenGui = Instance.new("ScreenGui")
 	screenGui.Name = "HiachiSettings"
 	screenGui.ResetOnSpawn = false
@@ -661,6 +662,9 @@ local function CreateSettingsGui()
 			screenGui:Destroy()
 		end
 	end)
+	]]
+
+	SpawnHiachi(100)
 end
 
 player.CharacterAdded:Connect(function(newChar)
